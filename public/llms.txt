@@ -1,18 +1,18 @@
 # Divyanshu Kumar
 
-> AI engineer building applications across applied GenAI, agent automation, document intelligence and computer vision.
+> I am an AI engineer building applications across applied GenAI, agent automation, document intelligence and computer vision.
 
 ## Portfolio
 
-- [Home](https://divyanshukumar.online/)
-- [Projects](https://divyanshukumar.online/#/projects)
-- [AutoFix AI / Vulnerability Remediation Agent](https://divyanshukumar.online/#/projects/autofix-ai)
+- [Home](https://www.divyanshukumar.online/)
+- [Projects](https://www.divyanshukumar.online/#/projects)
+- [Vulnerability Detection & Remediation Platform](https://www.divyanshukumar.online/#/projects/autofix-ai)
 - [Smart Vision Quality Control repository](https://github.com/lufiDK4674/Smart-Vision_Quality-Testing-System)
-- [Content Intelligence Engine](https://divyanshukumar.online/#/projects/document-intelligence)
-- [Experience](https://divyanshukumar.online/#/experience)
-- [Capabilities](https://divyanshukumar.online/#/skills)
-- [About](https://divyanshukumar.online/#/about)
-- [Contact](https://divyanshukumar.online/#/contact)
+- [Content Intelligence Engine — Document Ingestion & Hybrid Retrieval](https://www.divyanshukumar.online/#/projects/document-intelligence)
+- [Experience](https://www.divyanshukumar.online/#/experience)
+- [Capabilities](https://www.divyanshukumar.online/#/skills)
+- [About](https://www.divyanshukumar.online/#/about)
+- [Contact](https://www.divyanshukumar.online/#/contact)
 
 ## Professional profiles
 

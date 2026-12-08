@@ -21,7 +21,7 @@ export default function Projects() {
         .getElementById("more-projects-title")
         ?.scrollIntoView({ block: "start" });
   }, [requestedProject]);
-  const featured = professional.projects.filter((project) => project.featured);
+  const featured = professional.projects.filter((project) => project.featured).sort((a, b) => ["document-intelligence", "autofix-ai", "vidyavaani"].indexOf(a.id) - ["document-intelligence", "autofix-ai", "vidyavaani"].indexOf(b.id));
   const earlier = professional.projects.filter((project) => !project.featured);
   const categories = [
     "All",
@@ -43,11 +43,10 @@ export default function Projects() {
   return (
     <div className="page content-width">
       <header className="page-heading">
+        <p className="eyebrow">Selected work / Projects</p>
         <h1>Work, from the inside.</h1>
         <p>
-          Different problems, different systems: vulnerability remediation,
-          conveyor monitoring and document intelligence. Explore the work and
-          the decisions behind it.
+          Explore client work in document retrieval and vulnerability remediation, alongside voice and connected systems projects.
         </p>
       </header>
       <section aria-labelledby="featured-title">

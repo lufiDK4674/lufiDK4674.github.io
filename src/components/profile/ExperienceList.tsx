@@ -21,6 +21,11 @@ export function ExperienceList({
                 {role.title} · {role.type}
               </p>
               <p>{compact ? role.snapshot : role.summary}</p>
+              {!compact && role.bullets && (
+                <ul className="constraint-list">
+                  {role.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+                </ul>
+              )}
             </div>
           </li>
         ),

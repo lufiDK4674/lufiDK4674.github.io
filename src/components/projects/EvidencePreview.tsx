@@ -18,7 +18,7 @@ export function EvidencePreview({ compact = false }: { compact?: boolean }) {
               <ArrowRight aria-hidden="true" />
             </Link>
           ) : (
-            "Source to retrieval, under investigation."
+            "Source to retrieval: a diagnostic."
           )}
         </h2>
         <p>Reconstructed diagnostic · illustrative source</p>

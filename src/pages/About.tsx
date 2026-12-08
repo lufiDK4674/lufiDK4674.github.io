@@ -6,7 +6,8 @@ export default function About() {
   return (
     <div className="page content-width">
       <header className="page-heading">
-        <h1>About {professional.site.name.split(" ")[0]}.</h1>
+        <p className="eyebrow">About / Background</p>
+        <h1>About me.</h1>
         <p>{professional.about.introduction}</p>
       </header>
       <section className="about-opening" aria-labelledby="focus-title">

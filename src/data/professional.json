@@ -1,12 +1,12 @@
 {
   "site": {
     "name": "Divyanshu Kumar",
-    "headline": "AI engineer. Software builder.",
-    "heroSummary": "I build applications that connect AI models with data, tools and real workflows. My work spans agent automation, document intelligence and computer vision.",
-    "description": "Divyanshu Kumar is an AI engineer building applications across applied GenAI, agent automation, document intelligence and computer vision.",
-    "url": "https://divyanshukumar.online/",
+    "headline": "AI Engineer | Retrieval, LLM Evaluation & Automation",
+    "heroSummary": "I build document retrieval systems, developer-reviewed AI workflows, and voice assistants that answer student questions.",
+    "description": "I am an AI engineer building document retrieval systems, LLM applications and AI-assisted automation.",
+    "url": "https://www.divyanshukumar.online/",
     "email": "work.kumardivyanshu@gmail.com",
-    "city": "Ramgarh, Jharkhand, India",
+    "city": "Hyderabad, India",
     "github": "https://github.com/lufiDK4674",
     "linkedin": "https://www.linkedin.com/in/d4674k/",
     "socialImage": "/og-preview.png"
@@ -15,7 +15,7 @@
     "label": "AI Engineer resume",
     "publicPath": "/resumes/Divyanshu-Kumar-AI-Engineer.pdf",
     "approved": true,
-    "lastUpdated": "14 October 2026"
+    "lastUpdated": "8 December 2026"
   },
   "education": {
     "degree": "B.Tech Computer Science and Engineering",
@@ -29,11 +29,15 @@
       "id": "gennx",
       "organization": "GenNx Tech Solutions",
       "title": "Junior AI Engineer",
-      "type": "Full-time",
+      "type": "Freelance",
       "start": "2026-07",
-      "end": null,
-      "summary": "Developing document-processing and retrieval workflows, defining module contracts and investigating source-to-retrieval failures.",
-      "snapshot": "Document processing, retrieval and cross-module debugging."
+      "end": "2026-11",
+      "summary": "I worked on the Content Intelligence Engine, an enterprise document ingestion and retrieval pipeline. I diagnosed issues, selected solutions, directed Codex-assisted implementation, and reviewed and accepted changes.",
+      "snapshot": "Client document ingestion and retrieval.",
+      "bullets": [
+        "On the same approximately 100 queries, Codex-judged answer accuracy rose from 40% to 76% after adding a Qwen 0.6B reranker: a 36-percentage-point increase on that evaluation set.",
+        "I designed adaptive chunking and a direct-content path for parsed documents under 1,000 tokens."
+      ]
     },
     {
       "id": "sec4sys",
@@ -42,8 +46,12 @@
       "type": "Freelance",
       "start": "2025-11",
       "end": "2026-06",
-      "summary": "Built a LangGraph vulnerability-remediation workflow connecting report parsing, semantic code retrieval, patch proposals, response validation and pull-request creation.",
-      "snapshot": "Agent automation from vulnerability reports to proposed code changes."
+      "summary": "I owned the AI solution and human-in-the-loop ticket workflow within a wider vulnerability detection platform.",
+      "snapshot": "Client vulnerability remediation and ticket workflows.",
+      "bullets": [
+        "I built developer-facing Ask and beta Autofix workflows; during testing Autofix generated patches and opened pull requests for developer review. Complex vulnerabilities remained difficult.",
+        "I built ticket acceptance, reminders, escalation and security-officer approval for deadline extensions."
+      ]
     },
     {
       "id": "techgenius",
@@ -52,8 +60,12 @@
       "type": "Full-time",
       "start": "2025-08",
       "end": "2026-05",
-      "summary": "Developed API-driven employee-tracking and context-aware notification workflows with FastAPI, LLM APIs, and MQTT-connected sensor systems.",
-      "snapshot": "API workflows and MQTT-connected sensor integration."
+      "summary": "At an organization partnering with schools on AI, robotics and STEM education, I combined engineering projects with hands-on teaching.",
+      "snapshot": "Voice assistant, education workflows and mentoring.",
+      "bullets": [
+        "I built VidyaVaani, a Raspberry Pi voice assistant that answers student questions, then developed a lecture-management application with PostgreSQL, Google Sheets and Telegram reminders.",
+        "I mentored students on projects, competitions and hackathons; delivered AI and robotics workshops at IIT Gandhinagar, GSFC in Vadodara, and DA-IICT in Gandhinagar."
+      ]
     }
   ],
   "earlierExperience": [
@@ -64,7 +76,7 @@
       "type": "Internship",
       "start": "2025-02",
       "end": "2025-04",
-      "summary": "Completed a data-science internship."
+      "summary": "I completed a data-science internship."
     },
     {
       "id": "gyantu",
@@ -73,7 +85,7 @@
       "type": "Internship",
       "start": "2024-11",
       "end": "2025-01",
-      "summary": "Worked on a document-aware Q&A prototype using a RAG workflow and a Streamlit interface."
+      "summary": "I worked on a document-aware Q&A prototype using a RAG workflow and a Streamlit interface."
     },
     {
       "id": "lawazia",
@@ -82,84 +94,79 @@
       "type": "Traineeship",
       "start": "2023-11",
       "end": "2023-12",
-      "summary": "Built a blog application with authentication and responsive layouts."
+      "summary": "I built a blog application with authentication and responsive layouts."
     }
   ],
-  "overlapNote": "The Sec4Sys freelance engagement overlapped with full-time employment at Techgenius Institute. Concurrent months are counted once.",
+  "overlapNote": "The Sec4Sys freelance engagement overlapped with work at Techgenius Institute; overlapping months are not added together.",
   "capabilityGroups": [
     {
-      "title": "Agent workflows",
-      "description": "Connect model calls to tools, response contracts and recovery paths.",
+      "title": "Applied AI and retrieval",
+      "description": "I prepare document evidence and evaluate the context that reaches a model.",
       "tools": [
-        "LangGraph orchestration",
-        "Semantic code retrieval and CVE/CWE context",
-        "Structured JSON contracts and recovery loops"
+        "Document ingestion and adaptive chunking",
+        "Embeddings, hybrid search and reranking",
+        "LLM evaluation, ChromaDB and pgvector"
       ],
-      "projectIds": ["autofix-ai"]
+      "projectIds": [
+        "document-intelligence"
+      ]
     },
     {
-      "title": "Document intelligence",
-      "description": "Turn extracted content into traceable search representations and bounded evidence context.",
+      "title": "AI applications",
+      "description": "I connect models and tools with validation and human review.",
       "tools": [
-        "PDFium extraction and canonicalization",
-        "Source provenance and processing contracts",
-        "Structural and lexical/vector retrieval"
+        "LangGraph and LangChain",
+        "OpenAI and Anthropic APIs, Ollama",
+        "Tool calling, structured outputs and human review"
       ],
-      "projectIds": ["document-intelligence"]
+      "projectIds": [
+        "autofix-ai"
+      ]
     },
     {
-      "title": "Backend engineering",
-      "description": "Build the API and runtime layer around AI workflows.",
+      "title": "Backend and data",
+      "description": "I build and operate the data and API layer around applications.",
       "tools": [
-        "Python and FastAPI",
-        "LLM API integration",
-        "Docker packaging"
+        "Python, SQL and FastAPI",
+        "PostgreSQL, Docker and MinIO",
+        "Git and Linux"
       ],
-      "projectIds": ["autofix-ai"]
+      "projectIds": [
+        "document-intelligence",
+        "lecture-management"
+      ]
     },
     {
-      "title": "Computer vision",
-      "description": "Connect image processing to a physical monitoring problem.",
+      "title": "Voice and connected systems",
+      "description": "I build interfaces that connect speech and devices to useful workflows.",
       "tools": [
-        "OpenCV and YOLOv8",
-        "Freshness detection, logo recognition and OCR",
-        "NodeMCU hardware integration"
+        "ElevenLabs and Raspberry Pi",
+        "ESP32 and MQTT",
+        "Telegram bots"
       ],
-      "projectIds": ["smart-vision-qc"]
-    },
-    {
-      "title": "Data analysis",
-      "description": "Prepare and explore customer data, then present analytical outputs.",
-      "tools": [
-        "Pandas and ETL",
-        "Scikit-learn sentiment and churn modelling",
-        "Streamlit and Plotly dashboards"
-      ],
-      "projectIds": ["customer-insights"]
-    },
-    {
-      "title": "Connected systems",
-      "description": "Integrate sensor signals, application logic and hardware feedback.",
-      "tools": [
-        "MQTT-connected sensor workflows",
-        "OpenCV/Flask driver monitoring",
-        "NodeMCU and ESP-NOW robot coordination"
-      ],
-      "projectIds": ["driver-monitoring", "swarm-robotics"]
+      "projectIds": [
+        "vidyavaani",
+        "esp32-prototype"
+      ]
     }
   ],
   "projects": [
     {
       "id": "autofix-ai",
       "route": "/projects/autofix-ai",
-      "title": "AutoFix AI",
+      "title": "Vulnerability Detection & Remediation Platform",
       "category": "Agentic AI",
       "featured": true,
-      "summary": "Moving from a vulnerability report to a proposed code change with tool orchestration, code retrieval and response validation.",
-      "problem": "A remediation workflow needs to connect structured vulnerability details with relevant code before it can propose a change.",
-      "contribution": "I built the agent workflow, including report parsing, tool orchestration, structured JSON contracts, and error-recovery loops.",
-      "stack": ["Python", "LangGraph", "FastAPI", "Docker"],
-      "status": "Built during the Sec4Sys freelance engagement, which ended in June 2026. Implementation private; current maintenance status is not established.",
+      "summary": "I worked on a developer-facing workflow for reviewing findings, managing deadlines and testing proposed fixes.",
+      "problem": "Developers need to understand security findings, track deadlines and review proposed changes without surrendering control of their code.",
+      "contribution": "I owned the AI solution and human-in-the-loop ticket workflow. The wider team’s platform included the scanning and classification stages.",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "Docker"
+      ],
+      "status": "Completed and handed over to the client; Autofix was a beta feature.",
       "flowLabel": "Vulnerability report to reviewable pull request",
       "flowNote": "Implemented workflow overview. Response-contract validation does not establish patch correctness.",
       "flow": [
@@ -212,16 +219,40 @@
         "repository": null,
         "demo": null,
         "accessNote": "No public repository or demo is available. This page provides a high-level technical case study."
-      }
+      },
+      "employer": "Sec4Sys Technologies Pvt Ltd",
+      "caseSections": [
+        {
+          "title": "From scan to ticket",
+          "detail": "During CI/CD, rule-based SAST and DAST engines scanned the repository. A classification stage filtered duplicate findings and likely false positives; remaining findings became tickets. The scanners and classifier were part of the wider platform, not my individual contribution."
+        },
+        {
+          "title": "A ticket with a human decision",
+          "detail": "The workflow tracked acceptance and resolution. Deadlines depended on severity: critical 7 days, high 10 days, medium 15–20 days, and low 30 days. For example, an unaccepted critical ticket approaching its deadline triggered a reminder and could escalate to the developer’s manager and then higher management. A developer could request an extension for security-officer approval."
+        },
+        {
+          "title": "Ask and beta Autofix",
+          "detail": "Ask mode let developers discuss a finding and review suggested fixes. With developer authorization, beta Autofix cloned the repository, applied and tested a proposed patch, pushed a new branch and opened a pull request for review."
+        },
+        {
+          "title": "Implementation and limits",
+          "detail": "LangGraph orchestrated semantic code retrieval, CVE/CWE context, OpenAI and Anthropic APIs, structured JSON validation and recovery loops, exposed through FastAPI and Docker. Validating the model response format checked whether tools could parse it; testing a code change checked the proposed patch. During testing the agent produced patches and opened PRs, but complex vulnerabilities remained difficult."
+        }
+      ]
     },
     {
       "id": "smart-vision-qc",
       "route": null,
       "title": "Smart Vision Quality Control",
       "category": "Computer Vision",
-      "featured": true,
-      "summary": "Detecting freshness, logos and text on a conveyor, combining computer vision with hardware integration.",
-      "stack": ["Python", "OpenCV", "YOLOv8", "NodeMCU"],
+      "featured": false,
+      "summary": "I worked on a system that detects freshness, logos and text on a conveyor, combining computer vision with hardware integration.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "YOLOv8",
+        "NodeMCU"
+      ],
       "status": "Earlier project; public repository available.",
       "achievement": "Third place at BIT Sindri Innovathon.",
       "evidence": {
@@ -231,16 +262,50 @@
       }
     },
     {
+      "id": "vidyavaani",
+      "route": "/projects/vidyavaani",
+      "title": "VidyaVaani — Student Voice Assistant",
+      "employer": "Techgenius Institute",
+      "category": "Voice AI",
+      "featured": true,
+      "summary": "I built a Raspberry Pi assistant that lets students ask questions aloud and hear the response.",
+      "problem": "Students needed a spoken interface for asking questions and hearing an answer.",
+      "contribution": "I built and deployed the assistant application on a Raspberry Pi 5, using custom prompting for the model.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Raspberry Pi 5",
+        "ElevenLabs"
+      ],
+      "status": "Built at Techgenius Institute.",
+      "caseSections": [
+        {
+          "title": "From question to spoken answer",
+          "detail": "Microphone → ElevenLabs speech-to-text → prompted Qwen 3B model via API → ElevenLabs text-to-speech → speaker. The Python and FastAPI application ran on the Raspberry Pi; the model was accessed via an API, so the Pi deployment does not imply local model inference. Custom prompting did not fine-tune the model."
+        }
+      ],
+      "evidence": {
+        "repository": null,
+        "demo": null,
+        "accessNote": "No public repository or demo is available."
+      }
+    },
+    {
       "id": "document-intelligence",
       "route": "/projects/document-intelligence",
-      "title": "Content Intelligence Engine",
+      "title": "Content Intelligence Engine — Document Ingestion & Hybrid Retrieval",
       "category": "Document Intelligence",
       "featured": true,
-      "summary": "Making document content usable for search and AI through source provenance, processing contracts and cross-module debugging.",
-      "problem": "Successful text extraction does not guarantee useful retrieval or grounded answers. Fragments and oversized context can break the evidence path.",
-      "contribution": "I am the sole developer responsible for architecture, implementation, verification and deployment. AI coding tools are part of my development workflow; engineering decisions and acceptance remain my responsibility.",
-      "stack": ["Python", "PostgreSQL", "MinIO", "PDFium"],
-      "status": "Ongoing employer project; implementation private.",
+      "summary": "How I improved which document evidence reached a context-limited local model.",
+      "problem": "The system prepared evidence from documents so a local LLM could extract data and map it into tables.",
+      "contribution": "I diagnosed issues, chose technical solutions, directed Codex-assisted implementation, and reviewed and accepted the resulting changes.",
+      "stack": [
+        "Python",
+        "PostgreSQL",
+        "MinIO",
+        "PDFium"
+      ],
+      "status": "Completed and handed over to the client.",
       "flowLabel": "24-stage source-to-intelligence design",
       "flowNote": "The phase groups describe the architecture; their verification states do not imply every stage is complete.",
       "flow": [
@@ -293,7 +358,26 @@
         "repository": null,
         "demo": null,
         "accessNote": "The case study uses reconstructed diagnostic illustrations based on documented engineering findings."
-      }
+      },
+      "employer": "GenNx Tech Solutions",
+      "caseSections": [
+        {
+          "title": "Choosing what reaches the model",
+          "detail": "Hybrid retrieval returned candidate chunks, but the local model’s context limit could leave relevant material out. I added a Qwen 0.6B reranker to prioritize candidates. On the same set of approximately 100 queries, Codex-judged answer accuracy improved from 40% to 76%, a 36-percentage-point increase on that evaluation set. No human-rated benchmark or latency improvement was established."
+        },
+        {
+          "title": "Changing how context is assembled",
+          "detail": "Fixed chunk boundaries could separate information needed together, so I introduced adaptive chunking. For parsed documents under 1,000 tokens, I designed a path that attached the document directly to the extraction query and skipped index search. These changes were separate from the reranker experiment; no separate accuracy gain or speedup was measured."
+        },
+        {
+          "title": "Tracing a bad retrieval result",
+          "detail": "On one receipt, I traced text from PDF extraction through canonicalization into the legacy index. Of 496 stored chunks, 434 contained a single character, so a search result could point to a character instead of readable receipt content. This was a diagnosis on one receipt; a later test did not establish that it was fixed."
+        },
+        {
+          "title": "Architecture and scoped verification",
+          "detail": "The architecture specified 24 processing stages across 12 logical modules, including secure intake, integrity checks, extraction, canonicalization, provenance, chunking, embeddings, and lexical/vector retrieval. Seven PostgreSQL/MinIO integration checks passed for structure-aware invoice retrieval; they were a separate scoped result, not a test of the fragmented receipt."
+        }
+      ]
     },
     {
       "id": "customer-insights",
@@ -301,8 +385,14 @@
       "title": "Unified Customer Insights",
       "category": "Data Science",
       "featured": false,
-      "summary": "A customer analytics project combining sentiment analysis, churn prediction, ETL, and dashboards.",
-      "stack": ["Python", "Scikit-learn", "Pandas", "Streamlit", "Plotly"],
+      "summary": "I worked on a customer analytics project combining sentiment analysis, churn prediction, ETL and dashboards.",
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "Pandas",
+        "Streamlit",
+        "Plotly"
+      ],
       "status": "Earlier project; public repository available.",
       "achievement": "Finalist at HackFest '24, IIT ISM Dhanbad.",
       "evidence": {
@@ -317,8 +407,12 @@
       "title": "Fake News Detection",
       "category": "Data Science",
       "featured": false,
-      "summary": "A text-classification project using TF-IDF features and a Passive Aggressive Classifier.",
-      "stack": ["Python", "Scikit-learn", "TF-IDF"],
+      "summary": "I worked on a text-classification project using TF-IDF features and a Passive Aggressive Classifier.",
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "TF-IDF"
+      ],
       "status": "Earlier project; public repository available.",
       "evidence": {
         "repository": "https://github.com/lufiDK4674/DataScience_Techinterex/tree/main/TASK%204",
@@ -332,8 +426,13 @@
       "title": "Retail Sales Analysis",
       "category": "Data Science",
       "featured": false,
-      "summary": "A retail-sales analysis and visualization project.",
-      "stack": ["Python", "Pandas", "Plotly", "SQL"],
+      "summary": "I worked on a retail-sales analysis and visualization project.",
+      "stack": [
+        "Python",
+        "Pandas",
+        "Plotly",
+        "SQL"
+      ],
       "status": "Earlier project; public repository available.",
       "evidence": {
         "repository": "https://github.com/lufiDK4674/DataScience_Techinterex/tree/main/TASK%207",
@@ -347,8 +446,13 @@
       "title": "Driver Monitoring System",
       "category": "Computer Vision",
       "featured": false,
-      "summary": "A computer-vision project for driver-state monitoring with hardware feedback.",
-      "stack": ["Python", "OpenCV", "Flask", "MQTT"],
+      "summary": "I worked on a computer-vision project for driver-state monitoring with hardware feedback.",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Flask",
+        "MQTT"
+      ],
       "status": "Earlier project; no public repository or demo is listed.",
       "evidence": {
         "repository": null,
@@ -362,8 +466,12 @@
       "title": "Interactive Talking Robot",
       "category": "Robotics",
       "featured": false,
-      "summary": "A Raspberry Pi project combining conversational responses with speech output.",
-      "stack": ["Python", "Raspberry Pi", "Linux"],
+      "summary": "I worked on a Raspberry Pi project combining conversational responses with speech output.",
+      "stack": [
+        "Python",
+        "Raspberry Pi",
+        "Linux"
+      ],
       "status": "Earlier project; no public repository or demo is listed.",
       "evidence": {
         "repository": null,
@@ -377,8 +485,12 @@
       "title": "Swarm Robotics",
       "category": "Robotics",
       "featured": false,
-      "summary": "A multi-robot coordination project using NodeMCU and ESP-NOW communication.",
-      "stack": ["C++", "NodeMCU", "ESP-NOW"],
+      "summary": "I worked on a multi-robot coordination project using NodeMCU and ESP-NOW communication.",
+      "stack": [
+        "C++",
+        "NodeMCU",
+        "ESP-NOW"
+      ],
       "status": "Earlier project; no public repository or demo is listed.",
       "evidence": {
         "repository": null,
@@ -392,13 +504,74 @@
       "title": "Conversational RAG Chatbot",
       "category": "Agentic AI",
       "featured": false,
-      "summary": "A document-aware question-answering prototype with a Streamlit interface.",
-      "stack": ["Python", "LangChain", "ChromaDB", "Streamlit"],
+      "summary": "I worked on a document-aware question-answering prototype with a Streamlit interface.",
+      "stack": [
+        "Python",
+        "LangChain",
+        "ChromaDB",
+        "Streamlit"
+      ],
       "status": "Earlier project; no public repository or demo is listed.",
       "evidence": {
         "repository": null,
         "demo": null,
         "accessNote": "No public repository or demo is listed."
+      }
+    },
+    {
+      "id": "lecture-management",
+      "route": "/projects/lecture-management",
+      "title": "Lecture Management & Reminders",
+      "employer": "Techgenius Institute",
+      "category": "Automation",
+      "featured": false,
+      "summary": "I built a web application for lecture schedules, staff updates and next-day reminders.",
+      "problem": "Lecture schedules and employee details lived in Google Sheets, making lecture updates and tracking a manual workflow.",
+      "contribution": "I built the web application and reminder workflow.",
+      "stack": [
+        "PostgreSQL",
+        "Google Sheets",
+        "Telegram"
+      ],
+      "status": "Built at Techgenius Institute.",
+      "caseSections": [
+        {
+          "title": "The workflow",
+          "detail": "Employees and admins had separate logins. Staff could see a scheduled lecture’s topic and date, edit details when plans changed, and mark whether it took place. Records were saved to PostgreSQL and synchronized with Google Sheets. A Telegram bot reminded employees the night before, including the lecture topic and time."
+        }
+      ],
+      "evidence": {
+        "repository": null,
+        "demo": null,
+        "accessNote": "No public repository or demo is available."
+      }
+    },
+    {
+      "id": "esp32-prototype",
+      "route": "/projects/esp32-prototype",
+      "title": "ESP32 Sensor Reporting Prototype",
+      "employer": "Techgenius Institute",
+      "category": "Connected systems",
+      "featured": false,
+      "summary": "I built a prototype connecting sensors, local MQTT, an LLM and Telegram reports.",
+      "problem": "Explore how sensor readings could be interpreted and reported through a connected workflow.",
+      "contribution": "I built the prototype connecting the components.",
+      "stack": [
+        "ESP32",
+        "MQTT",
+        "Telegram"
+      ],
+      "status": "Prototype.",
+      "caseSections": [
+        {
+          "title": "Prototype flow",
+          "detail": "Sensors connected over a local MQTT network, an LLM interpreted conditions, and the system sent reports and suggestions through Telegram."
+        }
+      ],
+      "evidence": {
+        "repository": null,
+        "demo": null,
+        "accessNote": "No public repository or demo is available."
       }
     }
   ],
@@ -406,12 +579,12 @@
     {
       "title": "Third place",
       "event": "BIT Sindri Innovathon",
-      "detail": "Built a food-freshness, logo, and text-detection conveyor-monitoring project."
+      "detail": "I built a food-freshness, logo, and text-detection conveyor-monitoring project."
     },
     {
       "title": "Finalist",
       "event": "HackFest '24, IIT ISM Dhanbad",
-      "detail": "Presented a customer churn and sentiment analysis project."
+      "detail": "I presented a customer churn and sentiment analysis project."
     }
   ],
   "researchProject": {
@@ -431,11 +604,11 @@
   "seo": {
     "/": {
       "title": "Divyanshu Kumar | AI Engineer, Applied GenAI",
-      "description": "Divyanshu Kumar is an AI engineer building applications across applied GenAI, agent automation, document intelligence and computer vision."
+      "description": "I am an AI engineer building document retrieval systems, LLM applications and AI-assisted automation."
     },
     "/about": {
       "title": "About Divyanshu Kumar | AI Engineer",
-      "description": "Background, education, and engineering focus for Divyanshu Kumar, an AI Engineer based in Ramgarh, Jharkhand, India."
+      "description": "Learn about my background, education and engineering focus as an AI engineer based in Hyderabad, India."
     },
     "/experience": {
       "title": "Experience | Divyanshu Kumar, AI Engineer",
@@ -447,28 +620,28 @@
     },
     "/projects": {
       "title": "Projects | Divyanshu Kumar, AI Engineer",
-      "description": "Agent automation, conveyor computer vision and document intelligence: selected projects and engineering evidence by Divyanshu Kumar."
+      "description": "Explore my selected work in agent automation, computer vision and document intelligence."
     },
     "/projects/autofix-ai": {
-      "title": "AutoFix AI | Divyanshu Kumar",
-      "description": "A technical case study of a LangGraph workflow for vulnerability report parsing, semantic code retrieval, patch generation, validation, and pull requests."
+      "title": "Vulnerability Detection & Remediation Platform | Divyanshu Kumar",
+      "description": "Developer-reviewed AI remediation and human-in-the-loop ticket workflows for Sec4Sys."
     },
     "/projects/document-intelligence": {
-      "title": "Content Intelligence Engine | Divyanshu Kumar",
-      "description": "Sole-developer case study: a 24-stage document-intelligence architecture, PDFium fragmentation investigation and scoped PostgreSQL–MinIO retrieval integration."
+      "title": "Content Intelligence Engine — Document Ingestion & Hybrid Retrieval | Divyanshu Kumar",
+      "description": "A client document pipeline: retrieval decisions, Codex-judged evaluation and scoped engineering evidence."
     },
     "/services": {
       "title": "Technical Collaboration | Divyanshu Kumar",
-      "description": "Technical areas reflected in Divyanshu Kumar's document-intelligence and agentic automation work."
+      "description": "Explore the technical areas reflected in my document-intelligence and AI automation work."
     },
     "/contact": {
       "title": "Contact Divyanshu Kumar | AI Engineer",
-      "description": "Contact Divyanshu Kumar in Ramgarh, Jharkhand, India, by email or the accessible contact form."
+      "description": "Contact me in Hyderabad, India, by email or through the contact form."
     }
   },
   "seoNotFound": {
     "title": "Page not found | Divyanshu Kumar",
-    "description": "The requested page could not be found. Browse Divyanshu Kumar's engineering projects and experience."
+    "description": "The requested page could not be found. Browse my engineering projects and experience."
   },
   "documentIntelligence": {
     "proposition": "Turning enterprise documents into traceable intelligence.",
@@ -503,7 +676,7 @@
         "title": "Secure intake",
         "input": "Source bytes and intake request",
         "output": "Immutable, verified source identity and admission evidence",
-        "verification": "Designed; source-management implementation and scoped integration evidence documented.",
+        "verification": "This map describes the architecture, not end-to-end acceptance.",
         "steps": [
           {
             "number": 1,
@@ -516,7 +689,7 @@
         "title": "Native extraction and targeted recovery",
         "input": "Admitted source and parser capabilities",
         "output": "Native observations, materialized artifacts and governed recovery evidence",
-        "verification": "Native parsing implemented; receipt fragmentation reproduced. Recovery scope has separate component verification.",
+        "verification": "This map describes the architecture, not end-to-end acceptance.",
         "steps": [
           {
             "number": 2,
@@ -553,7 +726,7 @@
         "title": "Evidence reconciliation and canonicalization",
         "input": "Native and recovered observations with source locators",
         "output": "Reconciled evidence, coverage accounting and immutable canonical revision",
-        "verification": "Reconciliation and canonicalization components implemented. Current structural publication of the original receipt remains to be verified.",
+        "verification": "This map describes the architecture, not end-to-end acceptance.",
         "steps": [
           {
             "number": 9,
@@ -586,7 +759,7 @@
         "title": "Record semantics and optional business projections",
         "input": "Canonical revisions and source-grounded record evidence",
         "output": "Generic assertions and optional validated, versioned business projections",
-        "verification": "Selected record and typed-handoff integration slices verified; complete publication acceptance continues.",
+        "verification": "This map describes the architecture, not end-to-end acceptance.",
         "steps": [
           {
             "number": 15,
@@ -623,7 +796,7 @@
         "title": "Structural and lexical/vector retrieval",
         "input": "Eligible canonical content and source-bound structure",
         "output": "Search representations, lexical/vector generations and bounded evidence context",
-        "verification": "7/7 scoped PostgreSQL–MinIO structural integration checks passed. The full real-provider gate did not pass.",
+        "verification": "Seven scoped PostgreSQL/MinIO integration checks passed for structure-aware invoice retrieval.",
         "steps": [
           {
             "number": 22,
@@ -640,7 +813,7 @@
         "title": "Grounded intelligence",
         "input": "Authorized, bounded source context and a query",
         "output": "Cited answers or explicit uncertainty",
-        "verification": "API/provider components have test evidence; an accepted live cited answer is not yet established.",
+        "verification": "This map describes the architecture, not end-to-end acceptance.",
         "steps": [
           {
             "number": 24,
@@ -651,11 +824,11 @@
     ]
   },
   "about": {
-    "introduction": "From robotics and computer vision to applied GenAI, my work connects models to the software and systems around them.",
+    "introduction": "I build AI applications that connect models to useful data, tools and people.",
     "paragraphs": [
-      "My projects span conveyor monitoring with computer vision, customer analytics, and connected robotics. That work involved processing data, integrating hardware and making the result usable in an application.",
-      "At Techgenius, I developed API-driven workflows with FastAPI, LLM APIs and MQTT-connected sensors. My overlapping freelance work at Sec4Sys extended that practice into a LangGraph vulnerability-remediation workflow.",
-      "Today, my focus is applied GenAI: connecting models to tools and source evidence, defining processing contracts, and investigating failures across extraction, retrieval and application boundaries."
+      "My work includes document ingestion and retrieval, developer-reviewed vulnerability remediation, and VidyaVaani, a voice assistant for student questions.",
+      "I diagnose failures across the workflow, choose practical solutions, and review results against the limits of the available evidence.",
+      "Based in Hyderabad, India, I am open to remote, hybrid and on-site roles across India in applied AI, GenAI, AI automation, AI backend and junior data engineering."
     ]
   },
   "engineeringApproach": [
@@ -666,7 +839,7 @@
     },
     {
       "title": "Build the workflow around the model.",
-      "description": "A patch proposal needs more than a model call. AutoFix connects report parsing and code retrieval with response validation, tool execution and recovery loops.",
+      "description": "At Sec4Sys, I connected developer review, tools, response validation and recovery in an AI-assisted remediation workflow.",
       "projectId": "autofix-ai"
     }
   ]

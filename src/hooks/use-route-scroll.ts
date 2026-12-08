@@ -22,6 +22,14 @@ export function useRouteScroll() {
   }, []);
 
   useLayoutEffect(() => {
+    const section = new URLSearchParams(location.search).get("section");
+    if (section === "approach" && location.pathname === "/") {
+      initialLocation.current = false;
+      activeLocationKey.current = positionKey;
+      previousLocation.current = location;
+      document.getElementById("approach-title")?.scrollIntoView({ block: "start" });
+      return;
+    }
     if (initialLocation.current) {
       initialLocation.current = false;
       previousLocation.current = location;

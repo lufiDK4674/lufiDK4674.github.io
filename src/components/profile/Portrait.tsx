@@ -17,7 +17,7 @@ export function Portrait({
       srcSet={`${small} 160w, ${medium} 360w, ${large} 720w`}
       sizes={
         hero
-          ? "(max-width: 360px) 85px, (max-width: 600px) 104px, (max-width: 900px) 285px, 330px"
+          ? "(max-width: 600px) 120px, (max-width: 900px) 220px, 300px"
           : "(max-width: 600px) 225px, 330px"
       }
       alt={`Portrait of ${professional.site.name}`}

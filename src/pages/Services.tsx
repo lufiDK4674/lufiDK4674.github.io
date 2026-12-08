@@ -5,6 +5,7 @@ export default function Services() {
   return (
     <div className="page content-width narrow-page">
       <header className="page-heading">
+        <p className="eyebrow">Focus / Areas of work</p>
         <h1>{professional.services.title}</h1>
         <p>{professional.services.description}</p>
       </header>

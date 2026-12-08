@@ -67,10 +67,10 @@ export default function Contact() {
   return (
     <div className="page content-width">
       <header className="page-heading">
+        <p className="eyebrow">Contact / Get in touch</p>
         <h1>Contact</h1>
         <p>
-          For AI Engineer and Applied GenAI Engineer opportunities, direct email
-          is the most reliable way to reach me.
+          Open to remote, hybrid and on-site opportunities across India in applied AI, GenAI, AI automation, AI backend and junior data engineering.
         </p>
       </header>
 

@@ -77,6 +77,7 @@ export interface ProfessionalContent {
     end: string | null;
     summary: string;
     snapshot?: string;
+    bullets?: string[];
   }>;
   earlierExperience: ProfessionalContent["experience"];
   overlapNote: string;
@@ -91,6 +92,8 @@ export interface ProfessionalContent {
     route: string | null;
     title: string;
     category: string;
+    employer?: string;
+    caseSections?: Array<{ title: string; detail: string }>;
     featured: boolean;
     summary: string;
     problem?: string;

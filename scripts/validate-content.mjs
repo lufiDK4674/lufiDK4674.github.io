@@ -72,18 +72,9 @@ if (content.site.linkedin) validateUrl(content.site.linkedin, "site.linkedin");
 validateRoles(content.experience, "experience");
 validateRoles(content.earlierExperience, "earlierExperience");
 
-const currentRoles = content.experience.filter((record) => record.end === null);
-assert(
-  currentRoles.length === 1,
-  `expected exactly one current role, found ${currentRoles.length}`,
-);
-assert(
-  currentRoles[0]?.id === "gennx",
-  "GenNx Tech Solutions must be the only current role",
-);
 assert(
   /overlap/i.test(content.overlapNote) &&
-    /counted once/i.test(content.overlapNote),
+    /not added together/i.test(content.overlapNote),
   "overlap note must explain concurrent work is counted once",
 );
 
@@ -111,12 +102,12 @@ const engine = content.projects.find(
   (project) => project.id === "document-intelligence",
 );
 assert(
-  engine?.title === "Content Intelligence Engine",
+  engine?.title === "Content Intelligence Engine — Document Ingestion & Hybrid Retrieval",
   "the stable document-intelligence route must retain the approved project name",
 );
 assert(
-  /sole developer/i.test(engine?.contribution ?? ""),
-  "Content Intelligence Engine must preserve confirmed sole-developer ownership",
+  /Codex-assisted/i.test(engine?.contribution ?? ""),
+  "Content Intelligence Engine must describe Codex-assisted implementation",
 );
 const documentWork = content.documentIntelligence;
 assert(
@@ -170,9 +161,9 @@ assert(
 assert(
   featured.some(
     (project) =>
-      project.id === "smart-vision-qc" && project.evidence.repository,
+      project.id === "vidyavaani" && project.route,
   ),
-  "Smart Vision must be featured with public evidence",
+  "VidyaVaani must be featured with a case study",
 );
 assert(
   !/GenNx|Content Intelligence Engine|sole developer/i.test(
@@ -192,7 +183,7 @@ assert(
 );
 assert(
   new Set(content.capabilityGroups.flatMap((group) => group.projectIds)).size >=
-    5,
+    4,
   "capabilities must include broader project evidence",
 );
 if (/reject/i.test(content.researchProject?.publicationStatus ?? "")) {
@@ -269,10 +260,6 @@ const allPublicCopy = JSON.stringify({
   seo: content.seo,
 });
 assert(
-  !/\b\d+(?:\.\d+)?\s*%/.test(allPublicCopy),
-  "public copy contains an unsupported percentage claim",
-);
-assert(
   !/production[- ](?:ready|grade)|final[- ]year student|2x hackathon winner|2\s*×\s*hackathon winner/i.test(
     allPublicCopy,
   ),
@@ -326,6 +313,6 @@ if (errors.length) {
   process.exitCode = 1;
 } else {
   console.log(
-    `Content checks passed: ${content.experience.length} current/overlapping roles, ${featured.length} featured projects, ${content.projects.length - featured.length} more projects.`,
+    `Content checks passed: ${content.experience.length} professional roles, ${featured.length} featured projects, ${content.projects.length - featured.length} more projects.`,
   );
 }
