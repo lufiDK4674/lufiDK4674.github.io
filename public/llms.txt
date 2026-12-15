@@ -1,6 +1,6 @@
 # Divyanshu Kumar
 
-> I am an AI engineer building applications across applied GenAI, agent automation, document intelligence and computer vision.
+> I am an AI engineer building applications across LLM applications, retrieval, agent automation and document intelligence.
 
 ## Portfolio
 

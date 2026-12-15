@@ -26,7 +26,6 @@ export default function Projects() {
   const categories = [
     "All",
     ...new Set(earlier.map((project) => project.category)),
-    "Research",
   ];
   const filtered = useMemo(
     () =>
@@ -46,7 +45,7 @@ export default function Projects() {
         <p className="eyebrow">Selected work / Projects</p>
         <h1>Work, from the inside.</h1>
         <p>
-          Explore client work in document retrieval and vulnerability remediation, alongside voice and connected systems projects.
+          Explore client work in document retrieval and vulnerability remediation, alongside voice AI and automation projects.
         </p>
       </header>
       <section aria-labelledby="featured-title">
@@ -66,7 +65,7 @@ export default function Projects() {
         <div className="section-heading-row">
           <div>
             <h2 id="more-projects-title">More projects.</h2>
-            <p>Computer vision, robotics and data-science projects.</p>
+            <p>Computer vision, data-science and automation projects.</p>
           </div>
         </div>
         <Tabs
@@ -113,9 +112,7 @@ export default function Projects() {
                   <div className="empty-state" role="status">
                     <h3>No project matches this filter.</h3>
                     <p>
-                      {category === "Research"
-                        ? "No public research artifact is currently listed."
-                        : "Try another category or clear the search text."}
+                      Try another category or clear the search text.
                     </p>
                     <Button
                       variant="link"

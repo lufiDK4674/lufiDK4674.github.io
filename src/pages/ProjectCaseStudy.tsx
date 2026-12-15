@@ -18,7 +18,7 @@ export default function ProjectCaseStudy() {
       <header className="case-heading">
         <div>
           <p className="eyebrow">Case study {isDocument ? "01 / Retrieval engineering" : isSecurity ? "02 / Agentic automation" : `/ ${project.category}`}</p>
-          <h1>{project.title}</h1>
+          <h1>{project.title.split(" — ")[0]}{project.title.includes(" — ") && <span className="case-subtitle"> — {project.title.split(" — ").slice(1).join(" — ")}</span>}</h1>
           <p className="case-proposition">{project.summary}</p>
           <ul className="tag-list case-tags" aria-label="Project technologies">{project.stack.map((item) => <li key={item}>{item}</li>)}</ul>
         </div>

@@ -47,17 +47,17 @@ Update `src/data/professional.json`. Its exported value is checked against `Prof
 
 The approved resume is `public/resumes/Divyanshu-Kumar-AI-Engineer.pdf`. Replace it only with an explicitly approved PDF; asset generation does not rewrite it. The website address and separately approved PDF may differ until a new PDF is approved.
 
-The portrait is authentic. Project diagrams are conceptual or labelled reconstructed; they are not product screenshots. `node scripts/generate-portfolio-assets.mjs` optionally regenerates the responsive portrait assets and social preview using the existing PDF/canvas development dependency. See [DESIGN.md](DESIGN.md) for the preserved Signal Studio system.
+The portrait is authentic. Project diagrams are conceptual or labelled reconstructed; they are not product screenshots. `node scripts/generate-portfolio-assets.mjs` optionally regenerates the responsive portrait assets and social preview using the existing PDF/canvas development dependency. See [DESIGN.md](DESIGN.md) for the current design system.
 
 ## Contact configuration
 
-Copy `.env.example` to ignored `.env.local` and set `VITE_CONTACT_API_URL` to the intended Worker origin. Without it, the form preserves entered text and offers direct email. It does not pretend to send successfully.
+Copy `.env.example` to ignored `.env.local` and set `VITE_WEB3FORMS_ACCESS_KEY` to your Web3Forms access key. The form posts directly to Web3Forms. Without a key, the form preserves entered text and offers direct email. It does not pretend to send successfully.
 
 The browser receives only the endpoint URL. Provider credentials and rate limiting remain in the Worker; see [worker/README.md](worker/README.md). Do not commit `.env`, `.dev.vars`, tokens, customer documents or private project evidence. Tests stub provider requests and never deliver messages.
 
 ## Checks and deployment
 
-Pull requests run `.github/workflows/checks.yml`. The main-branch Pages workflow performs the same checks before uploading `dist/`. It maps the existing GitHub Actions secret `CHAT_API_URL` to `VITE_CONTACT_API_URL`; the secret name is historical.
+Pull requests run `.github/workflows/checks.yml`. The main-branch Pages workflow performs the same checks before uploading `dist/`. It maps the GitHub Actions secret `WEB3FORMS_ACCESS_KEY` to `VITE_WEB3FORMS_ACCESS_KEY`.
 
 **Pushing to main publishes the frontend through GitHub Actions.** It does not deploy the Worker. Confirm the contact endpoint separately; live message delivery is not covered by the stubbed tests. Generated `dist/`, local review screenshots/rollback snapshots and design explorations are ignored, retained locally, and are not application source.
 

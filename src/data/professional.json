@@ -1,8 +1,8 @@
 {
   "site": {
     "name": "Divyanshu Kumar",
-    "headline": "AI Engineer | Retrieval, LLM Evaluation & Automation",
-    "heroSummary": "I build document retrieval systems, developer-reviewed AI workflows, and voice assistants that answer student questions.",
+    "headline": "AI Engineer | LLM Applications, RAG & Agentic Workflows",
+    "heroSummary": "Recent work: a client document-retrieval pipeline, a vulnerability-remediation assistant that opens pull requests for developer review, and a Raspberry Pi voice assistant for student questions.",
     "description": "I am an AI engineer building document retrieval systems, LLM applications and AI-assisted automation.",
     "url": "https://www.divyanshukumar.online/",
     "email": "work.kumardivyanshu@gmail.com",
@@ -137,16 +137,15 @@
       ]
     },
     {
-      "title": "Voice and connected systems",
-      "description": "I build interfaces that connect speech and devices to useful workflows.",
+      "title": "Voice and integrations",
+      "description": "I build interfaces that connect speech and chat tools to useful workflows.",
       "tools": [
         "ElevenLabs and Raspberry Pi",
-        "ESP32 and MQTT",
+        "Telegram bots and Google Sheets",
         "Telegram bots"
       ],
       "projectIds": [
-        "vidyavaani",
-        "esp32-prototype"
+        "vidyavaani"
       ]
     }
   ],
@@ -277,7 +276,7 @@
         "Raspberry Pi 5",
         "ElevenLabs"
       ],
-      "status": "Built at Techgenius Institute.",
+      "status": "Built and deployed on a Raspberry Pi 5.",
       "caseSections": [
         {
           "title": "From question to spoken answer",
@@ -298,7 +297,7 @@
       "featured": true,
       "summary": "How I improved which document evidence reached a context-limited local model.",
       "problem": "The system prepared evidence from documents so a local LLM could extract data and map it into tables.",
-      "contribution": "I diagnosed issues, chose technical solutions, directed Codex-assisted implementation, and reviewed and accepted the resulting changes.",
+      "contribution": "I was the sole developer on this project. I diagnosed issues, chose technical solutions, directed Codex-assisted implementation, and reviewed and accepted the resulting changes.",
       "stack": [
         "Python",
         "PostgreSQL",
@@ -421,26 +420,6 @@
       }
     },
     {
-      "id": "retail-sales-analysis",
-      "route": null,
-      "title": "Retail Sales Analysis",
-      "category": "Data Science",
-      "featured": false,
-      "summary": "I worked on a retail-sales analysis and visualization project.",
-      "stack": [
-        "Python",
-        "Pandas",
-        "Plotly",
-        "SQL"
-      ],
-      "status": "Earlier project; public repository available.",
-      "evidence": {
-        "repository": "https://github.com/lufiDK4674/DataScience_Techinterex/tree/main/TASK%207",
-        "demo": null,
-        "accessNote": "Public repository available; no hosted demo."
-      }
-    },
-    {
       "id": "driver-monitoring",
       "route": null,
       "title": "Driver Monitoring System",
@@ -452,44 +431,6 @@
         "OpenCV",
         "Flask",
         "MQTT"
-      ],
-      "status": "Earlier project; no public repository or demo is listed.",
-      "evidence": {
-        "repository": null,
-        "demo": null,
-        "accessNote": "No public repository or demo is listed."
-      }
-    },
-    {
-      "id": "talking-robot",
-      "route": null,
-      "title": "Interactive Talking Robot",
-      "category": "Robotics",
-      "featured": false,
-      "summary": "I worked on a Raspberry Pi project combining conversational responses with speech output.",
-      "stack": [
-        "Python",
-        "Raspberry Pi",
-        "Linux"
-      ],
-      "status": "Earlier project; no public repository or demo is listed.",
-      "evidence": {
-        "repository": null,
-        "demo": null,
-        "accessNote": "No public repository or demo is listed."
-      }
-    },
-    {
-      "id": "swarm-robotics",
-      "route": null,
-      "title": "Swarm Robotics",
-      "category": "Robotics",
-      "featured": false,
-      "summary": "I worked on a multi-robot coordination project using NodeMCU and ESP-NOW communication.",
-      "stack": [
-        "C++",
-        "NodeMCU",
-        "ESP-NOW"
       ],
       "status": "Earlier project; no public repository or demo is listed.",
       "evidence": {
@@ -533,39 +474,11 @@
         "Google Sheets",
         "Telegram"
       ],
-      "status": "Built at Techgenius Institute.",
+      "status": "PostgreSQL application with Google Sheets sync and Telegram reminders.",
       "caseSections": [
         {
           "title": "The workflow",
           "detail": "Employees and admins had separate logins. Staff could see a scheduled lecture’s topic and date, edit details when plans changed, and mark whether it took place. Records were saved to PostgreSQL and synchronized with Google Sheets. A Telegram bot reminded employees the night before, including the lecture topic and time."
-        }
-      ],
-      "evidence": {
-        "repository": null,
-        "demo": null,
-        "accessNote": "No public repository or demo is available."
-      }
-    },
-    {
-      "id": "esp32-prototype",
-      "route": "/projects/esp32-prototype",
-      "title": "ESP32 Sensor Reporting Prototype",
-      "employer": "Techgenius Institute",
-      "category": "Connected systems",
-      "featured": false,
-      "summary": "I built a prototype connecting sensors, local MQTT, an LLM and Telegram reports.",
-      "problem": "Explore how sensor readings could be interpreted and reported through a connected workflow.",
-      "contribution": "I built the prototype connecting the components.",
-      "stack": [
-        "ESP32",
-        "MQTT",
-        "Telegram"
-      ],
-      "status": "Prototype.",
-      "caseSections": [
-        {
-          "title": "Prototype flow",
-          "detail": "Sensors connected over a local MQTT network, an LLM interpreted conditions, and the system sent reports and suggestions through Telegram."
         }
       ],
       "evidence": {
@@ -603,7 +516,7 @@
   },
   "seo": {
     "/": {
-      "title": "Divyanshu Kumar | AI Engineer, Applied GenAI",
+      "title": "Divyanshu Kumar | AI Engineer, LLM Applications & RAG",
       "description": "I am an AI engineer building document retrieval systems, LLM applications and AI-assisted automation."
     },
     "/about": {
@@ -616,7 +529,7 @@
     },
     "/skills": {
       "title": "Engineering Capabilities | Divyanshu Kumar",
-      "description": "Evidence-linked capabilities in applied GenAI, agent workflows, document retrieval, Python APIs, computer vision, data analysis and connected systems."
+      "description": "Evidence-linked capabilities in applied GenAI, agent workflows, document retrieval, Python APIs, computer vision, data analysis and voice assistants."
     },
     "/projects": {
       "title": "Projects | Divyanshu Kumar, AI Engineer",
@@ -828,7 +741,7 @@
     "paragraphs": [
       "My work includes document ingestion and retrieval, developer-reviewed vulnerability remediation, and VidyaVaani, a voice assistant for student questions.",
       "I diagnose failures across the workflow, choose practical solutions, and review results against the limits of the available evidence.",
-      "Based in Hyderabad, India, I am open to remote, hybrid and on-site roles across India in applied AI, GenAI, AI automation, AI backend and junior data engineering."
+      "Based in Hyderabad, India, I am looking for roles in Hyderabad, Kolkata, Bhubaneswar or remote, in applied AI, GenAI, LLM applications and AI automation."
     ]
   },
   "engineeringApproach": [
