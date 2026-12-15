@@ -6,9 +6,17 @@ export function PageMeta() {
   const location = useLocation();
   const path =
     location.pathname === "/" ? "/" : location.pathname.replace(/\/$/, "");
+  const project = professional.projects.find(
+    (item) => item.route && item.route === path,
+  );
   const page =
     professional.seo[path as keyof typeof professional.seo] ??
-    professional.seoNotFound;
+    (project
+      ? {
+          title: `${project.title} | ${professional.site.name}`,
+          description: project.summary,
+        }
+      : professional.seoNotFound);
   const canonical = professional.site.url;
 
   useEffect(() => {

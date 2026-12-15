@@ -51,7 +51,7 @@ export function Navbar() {
     <header className="site-header">
       <div className="header-inner">
         <Link className="wordmark" to="/">
-          <span className="wordmark-copy"><strong>{professional.site.name}</strong><small>Applied AI / Systems</small></span>
+          <span className="wordmark-copy"><strong>{professional.site.name}</strong><small>AI Engineer</small></span>
           <span className="sr-only">, home</span>
         </Link>
 

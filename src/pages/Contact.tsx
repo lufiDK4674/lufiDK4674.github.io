@@ -7,7 +7,9 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 
 type SubmissionState = "idle" | "loading" | "success" | "error";
-const contactApiUrl = import.meta.env.VITE_CONTACT_API_URL?.replace(/\/$/, "");
+const WEB3FORMS_URL = "https://api.web3forms.com/submit";
+// Web3Forms access keys are public by design; restrict the key to this domain in the Web3Forms dashboard.
+const web3formsKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY?.trim();
 
 export default function Contact() {
   const [state, setState] = useState<SubmissionState>("idle");
@@ -25,7 +27,15 @@ export default function Contact() {
     setState("loading");
     setMessage("Sending your message…");
 
-    if (!contactApiUrl) {
+    if (form.website) {
+      // Honeypot filled: act as if sent, send nothing.
+      setForm({ name: "", email: "", message: "", website: "" });
+      setState("success");
+      setMessage("Message sent. Thank you for getting in touch.");
+      return;
+    }
+
+    if (!web3formsKey) {
       setState("error");
       setMessage(
         "The contact form is not connected right now. Please email me directly. Your message is still here.",
@@ -34,22 +44,28 @@ export default function Contact() {
     }
 
     try {
-      const response = await fetch(`${contactApiUrl}/contact`, {
+      const response = await fetch(WEB3FORMS_URL, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: web3formsKey,
+          subject: `Portfolio message from ${form.name}`,
+          from_name: "Portfolio contact form",
+          name: form.name,
+          email: form.email,
+          message: form.message,
+        }),
       });
-      let body: { ok?: boolean; message?: string } = {};
+      let body: { success?: boolean } = {};
       try {
         body = await response.json();
       } catch {
         /* use the recovery message below */
       }
-      if (!response.ok || !body.ok) {
+      if (!response.ok || !body.success) {
         setState("error");
         setMessage(
-          body.message ||
-            "The message could not be sent. Please email me directly. Your message is still here.",
+          "The message could not be sent. Please email me directly. Your message is still here.",
         );
         return;
       }
@@ -70,7 +86,7 @@ export default function Contact() {
         <p className="eyebrow">Contact / Get in touch</p>
         <h1>Contact</h1>
         <p>
-          Open to remote, hybrid and on-site opportunities across India in applied AI, GenAI, AI automation, AI backend and junior data engineering.
+          Open to roles in Hyderabad, Kolkata and Bhubaneswar, or remote, in applied AI, GenAI, LLM applications and AI automation.
         </p>
       </header>
 

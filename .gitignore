@@ -36,3 +36,12 @@ worker/review-evidence/
 *.njsproj
 *.sln
 *.sw?
+
+# Private interview notes
+INTERVIEW-PREP.md
+
+# Private/local-only: alternate resumes and design tooling
+Resume/
+.github/skills/
+.github/agents/
+.github/hooks/

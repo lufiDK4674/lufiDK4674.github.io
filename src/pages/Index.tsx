@@ -8,22 +8,19 @@ import { Button } from "@/components/ui/button";
 import { professional } from "@/data/professional";
 export default function Index() {
   const featured = professional.projects.filter((project) => project.featured).sort((a, b) => ["document-intelligence", "autofix-ai", "vidyavaani"].indexOf(a.id) - ["document-intelligence", "autofix-ai", "vidyavaani"].indexOf(b.id));
-  const current = professional.experience.find((role) => role.end === null);
   return (
     <div className="page-home content-width">
       <section className="unified-hero" aria-labelledby="intro-title">
         <div className="unified-hero-copy">
-          <p className="eyebrow">Hello / Applied AI engineering</p>
-          <h1 id="intro-title">Hi, I’m Divyanshu.</h1>
-          <p className="intro-summary">I’m an AI Engineer and Applied AI Engineer. I build independently and with teams, bringing adaptability, agile collaboration, clear communication, and problem-solving to every project.</p>
-          <h2>I build AI systems that work with real data.</h2>
+          <p className="eyebrow">AI Engineer / LLMs, RAG, agents</p>
+          <h1 id="intro-title">Divyanshu Kumar.</h1>
+          <h2>I build retrieval, LLM and agent systems that work on real documents and real workflows.</h2>
           <p className="hero-summary">{professional.site.heroSummary}</p>
           <div className="hero-actions">
             <Button asChild className="button button-primary"><Link to="/projects">Explore selected work <ArrowRight aria-hidden="true" /></Link></Button>
             <ResumeDownload compact />
           </div>
-          <p className="hero-availability">Open to AI / GenAI roles · Hyderabad, India · Remote, hybrid &amp; on-site across India</p>
-          {current && <p className="hero-current-role">Currently {current.title} at {current.organization}.</p>}
+          <p className="hero-availability">Open to AI / GenAI roles · Hyderabad, Kolkata, Bhubaneswar or remote</p>
         </div>
         <Portrait className="intro-portrait" hero />
         <div className="system-panel" aria-label="Document retrieval workflow">
@@ -50,7 +47,7 @@ export default function Index() {
             <ProjectCard key={project.id} project={project} />
           ))}
         </div>
-        <div className="worklog"><span>Also in the worklog</span><p><Link to="/projects/lecture-management">Lecture Management &amp; Reminders</Link> · <Link to="/projects/esp32-prototype">ESP32 Sensor Reporting</Link> · <Link to="/projects?project=smart-vision-qc">Computer Vision QC</Link> · <Link to="/projects?project=swarm-robotics">Swarm Robotics</Link></p></div>
+        <div className="worklog"><span>Also in the worklog</span><p><Link to="/projects/lecture-management">Lecture Management &amp; Reminders</Link> · <Link to="/projects?project=smart-vision-qc">Computer Vision QC</Link></p></div>
       </section>
       <section className="editorial-section home-capabilities" aria-labelledby="capabilities-title">
         <div className="editorial-heading"><div><p className="eyebrow">02 / How I work</p><h2 id="capabilities-title">Engineering starts before the model.</h2></div><p>I trace the path from raw inputs to model output, then test the seams where systems tend to fail.</p></div>
@@ -60,7 +57,7 @@ export default function Index() {
           <div><span>C</span><h3>Backend &amp; data</h3><p>Python · FastAPI · REST APIs · PostgreSQL · Docker · MinIO</p></div>
           <div><span>D</span><h3>Models &amp; validation</h3><p>OpenAI and Anthropic APIs · Ollama · Qwen · LLM evaluation</p></div>
         </div>
-        <div className="voice-row"><span>Voice &amp; connected systems</span><p>ElevenLabs · Raspberry Pi 5 · ESP32 · MQTT · Telegram bots</p></div>
+        <div className="voice-row"><span>Voice &amp; integrations</span><p>ElevenLabs · Raspberry Pi 5 · Telegram bots · Google Sheets</p></div>
         <Link className="text-link" to="/skills">Explore capabilities <ArrowRight aria-hidden="true" /></Link>
       </section>
       <section className="editorial-section" aria-labelledby="approach-title">

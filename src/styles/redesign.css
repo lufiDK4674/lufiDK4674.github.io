@@ -323,7 +323,7 @@ body { font-size: 18px; }
  .hero-summary, .page-heading > p:not(.eyebrow), .case-proposition { font-size: 18px; }
 }
 /* Apply the reading size on every route, including previously uncaught copy. */
-main p:not(.eyebrow):not(.project-category):not(.system-label):not(.system-flow-label),
+main p:not(.eyebrow):not(.hero-availability):not(.project-category):not(.system-label):not(.system-flow-label),
 .site-footer p,
 main :is(.constraint-list, .service-topic-list, .capability-items, .phase-appendix) li {
   font-size: 17px !important;
@@ -368,7 +368,7 @@ main .intro-summary { max-width: 46ch; font-size: 21px !important; line-height: 
 }
 .unified-hero { display: grid; grid-template-columns: minmax(0,1fr) minmax(200px,300px); column-gap: 70px; row-gap: 42px; align-items: start; padding-block: 70px; }
 .unified-hero-copy h1 { font-size: clamp(44px,5vw,70px); }
-.unified-hero-copy h2 { font-size: clamp(24px,2.4vw,32px); line-height: 1.2; margin-top: 30px; max-width: 26ch; }
+.unified-hero-copy h2 { font-size: clamp(24px,2.4vw,32px); line-height: 1.2; margin-top: 30px; max-width: 34ch; }
 .unified-hero-copy .hero-summary { margin-top: 12px; max-width: 60ch; }
 .unified-hero .system-panel { grid-column: 1 / -1; }
 .unified-hero .system-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
@@ -404,3 +404,5 @@ main .intro-summary { max-width: 46ch; font-size: 21px !important; line-height: 
   .unified-hero { padding-bottom: 16px; }
   .home-featured { margin-top: 16px; }
 }
+
+.editorial-case .case-heading h1 .case-subtitle { display: block; margin-top: 12px; font-size: .42em; line-height: 1.25; font-weight: 500; color: var(--ink-muted); letter-spacing: 0; }
